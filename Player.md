@@ -44,14 +44,19 @@ Seek to a position in the track, in milliseconds
 
 ### Player:volume(`number?` volume)
 Set the volume of the player
+
 Default: `100`
+
 Range: `0 - 1000`
 
 ### Player:equalizer(`number` band, `number` gain)
 Utilize the player equalizer
+
 Range of band: `0 - 14`
+
 Range of gain: `-0.25 - 1`
 
 ### Player:destroy()
 Internally delete the Player
+
 *NOTE: You should use `VoiceManager:leave()` instead*
