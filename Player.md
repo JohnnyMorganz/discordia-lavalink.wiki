@@ -25,7 +25,7 @@ Returns data about the Player and the track. This contains:
 
 ## Methods
 ### Player:play(`table` track, `table?` options)
-Play a track. The track specified should be retrieved from the API
+Play a track. The track specified should be retrieved from the API.
 Options can include:
 - `startTime`: position where track should be started
 - `endTime`: position where track should be ended
