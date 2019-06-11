@@ -10,11 +10,14 @@ Node settings:
 }
 ```
 `VoiceManager(client, nodes)`
-### VoiceManager.api
-Property to retrieve the API for Lavalink
 
 ***
 
+## Properties
+### VoiceManager.api
+Property to retrieve the API for Lavalink
+
+## Methods
 ### VoiceManager:join(channel, host?)
 Join a GuildVoiceChannel
 You can provide a specific host, otherwise the first host will be used
